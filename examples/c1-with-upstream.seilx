@@ -1,0 +1,49 @@
+{
+  "format": "seilx-bundle/C1",
+  "bundle_id": "public-c1-with-upstream",
+  "timestamp": "2026-12-16T00:00:00Z",
+  "decision_state": {
+    "classification": "PUBLIC SYNTHETIC EXAMPLE - NOT EVIDENCE",
+    "description": "Demonstrates the structure of a C1 bundle only"
+  },
+  "external_verdicts": [
+    {
+      "source": "RTK-1",
+      "classification": "PUBLIC MOCK - NOT EVIDENCE",
+      "minimal_interoperable_artifact": {
+        "verdict_value": "C1",
+        "canonical_hash": "sha256:5bb9378f794e83e24e17039673af1137efc2b33fbeaaf9c52b7dfd81780e1c1a",
+        "signing_key": {
+          "key_id": "rtk-key-2026-01"
+        }
+      }
+    }
+  ],
+  "hash_chain": [
+    {
+      "block": 0,
+      "label": "metadata",
+      "hash": "sha256:a6c0b3ed418c38564b87ed11a15df1780a86971e071d582050d1443cdf33f2f9"
+    },
+    {
+      "block": 1,
+      "label": "decision_state",
+      "hash": "sha256:7b30c1f5c9cacd568b5eebb6e4daee8a8b2fe4715440f68c1b2b2a0206c9aa65"
+    },
+    {
+      "block": 2,
+      "label": "external_verdicts",
+      "hash": "sha256:e3f8446284b6e48bf8576eec306374884cbae07d414873dd1030a6235be069f6"
+    },
+    {
+      "block": 3,
+      "label": "chain_root",
+      "hash": "sha256:fc6f2b4a4cc696a2fc5171343ad7dcc2ac6130b70465bc37a4e76e596813f5b5"
+    }
+  ],
+  "signature": {
+    "algorithm": "ECDSA-P256-SHA256",
+    "key_id": "seilx-c1-public-example-only",
+    "value": "MEYCIQC89lSSkG6y7P0mIjPplbSQVEvJ+XI/dOFgImH/SNxoawIhAPKV7bT6vtapCfcuORJtfCR237mDTdhrhTQb/wqpbwR8"
+  }
+}

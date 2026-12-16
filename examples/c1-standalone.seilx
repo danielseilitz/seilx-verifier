@@ -1,0 +1,31 @@
+{
+  "format": "seilx-bundle/C1",
+  "bundle_id": "public-c1-standalone",
+  "timestamp": "2026-12-16T00:00:00Z",
+  "decision_state": {
+    "classification": "PUBLIC SYNTHETIC EXAMPLE - NOT EVIDENCE",
+    "description": "Demonstrates the structure of a C1 bundle only"
+  },
+  "hash_chain": [
+    {
+      "block": 0,
+      "label": "metadata",
+      "hash": "sha256:aff962be656e3ce3baebf6fbe35c5f3213f2b8bb3df0f058de8b966a6bf0aaa2"
+    },
+    {
+      "block": 1,
+      "label": "decision_state",
+      "hash": "sha256:7b30c1f5c9cacd568b5eebb6e4daee8a8b2fe4715440f68c1b2b2a0206c9aa65"
+    },
+    {
+      "block": 2,
+      "label": "chain_root",
+      "hash": "sha256:b8a5816dc56839d8b8db4b55fb047ae9f75fedd27ffc815bd9a454936de5850a"
+    }
+  ],
+  "signature": {
+    "algorithm": "ECDSA-P256-SHA256",
+    "key_id": "seilx-c1-public-example-only",
+    "value": "MEYCIQC/QqZp+CNPXxhy8N2t4y7n0n9nElOZHXbO2TE6bOwI1gIhAJAXuqcb2FCTkZPzbPgEolmtExu2oq7HFU5AwgfzyU6C"
+  }
+}
