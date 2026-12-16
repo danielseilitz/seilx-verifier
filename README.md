@@ -1,5 +1,15 @@
 # SEILX Verifier
 
+## Research Prototype — Technical Review
+
+This repository contains an early SEILX research prototype currently undergoing internal technical review.
+
+The verifier must not be used as the sole basis for production integrity decisions, forensic conclusions, or regulatory assessments.
+
+Verification results are limited to the specific checks implemented in the respective version. A successful verification does not, by itself, establish the authenticity of the underlying event or the independence of its evidence source.
+
+Historical capability claims below remain subject to technical review and should not be treated as established guarantees.
+
 Cryptographic evidence integrity verifier for AI decision-state bundles.
 Detects post-decision tampering via a multi-layer hash chain and signature verification.
 Supports compositional verification across sovereign governance layers (Layer 1 × Layer 3).
